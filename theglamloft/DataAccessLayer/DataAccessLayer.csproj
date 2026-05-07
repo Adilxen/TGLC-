@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7C8D5234-9CE3-4590-B6ED-F6675BA25A63}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DataAccessLayer</RootNamespace>
+    <AssemblyName>DataAccessLayer</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddAdvanceFormDAL.cs" />
+    <Compile Include="AddControlFormDAL.cs" />
+    <Compile Include="AddEmployeeDAL.cs" />
+    <Compile Include="AddOpeningFormDAL.cs" />
+    <Compile Include="AddPolicyDAL.cs" />
+    <Compile Include="AddReceivingFormDAL.cs" />
+    <Compile Include="AddServiceSaleDAL.cs" />
+    <Compile Include="AddSubsidiaryFormDAL.cs" />
+    <Compile Include="AddToCartDAL.cs" />
+    <Compile Include="AdvanceViewFormDAL.cs" />
+    <Compile Include="AppointmentAddDAL.cs" />
+    <Compile Include="AppointmentHistoryDAL.cs" />
+    <Compile Include="AppointmentViewDAL.cs" />
+    <Compile Include="AttendanceAddDAL.cs" />
+    <Compile Include="AttendanceViewDAL.cs" />
+    <Compile Include="BankPaymentVoucherAddDAL.cs" />
+    <Compile Include="BankPaymentVoucherReportDAL.cs" />
+    <Compile Include="BankPaymentVoucherViewDAL.cs" />
+    <Compile Include="BankReceiptVoucherAddDAL.cs" />
+    <Compile Include="BankReceiptVoucherReportDAL.cs" />
+    <Compile Include="BankReceiptVoucherViewDAL.cs" />
+    <Compile Include="BookingDAL.cs" />
+    <Compile Include="BookingViewDAL.cs" />
+    <Compile Include="BrandAddDAL.cs" />
+    <Compile Include="BrandDeleteDAL.cs" />
+    <Compile Include="BrandViewDAL.cs" />
+    <Compile Include="CashPaymentVoucherAddDAL.cs" />
+    <Compile Include="CashPaymentVoucherReportDAL.cs" />
+    <Compile Include="CashPaymentVoucherViewDAL.cs" />
+    <Compile Include="CashReceiptVoucherAddDAL.cs" />
+    <Compile Include="CashReceiptVoucherReportDAL.cs" />
+    <Compile Include="CashReceiptVoucherViewDAL.cs" />
+    <Compile Include="CallLogsDAL.cs" />
+    <Compile Include="CashRequestDAL.cs" />
+    <Compile Include="ClosingDal.cs" />
+    <Compile Include="ClosingReportDAL.cs" />
+    <Compile Include="CommonDAL.cs" />
+    <Compile Include="CommssionBasedProcessReportDAL.cs" />
+    <Compile Include="ControlAccountViewDAL.cs" />
+    <Compile Include="CustomerAddDAL.cs" />
+    <Compile Include="ExecutiveCustomerDAL.cs" />
+    <Compile Include="CustomerDeleteDAL.cs" />
+    <Compile Include="CustomerViewDAL.cs" />
+    <Compile Include="DailyReceivingReportDAL.cs" />
+    <Compile Include="DailySaleReportDAL.cs" />
+    <Compile Include="DailySaleWithOutProductsDAL.cs" />
+    <Compile Include="DealInsertDAL.cs" />
+    <Compile Include="DealViewDAL.cs" />
+    <Compile Include="DeleteEmployeeDAL.cs" />
+    <Compile Include="EmployeeAssignDL.cs" />
+    <Compile Include="EmployeeDetailReportDAL.cs" />
+    <Compile Include="EmployeeViewDAL.cs" />
+    <Compile Include="Event.cs" />
+    <Compile Include="BookingEvent.cs" />
+    <Compile Include="GetBookingDataForCalDAL.cs" />
+    <Compile Include="GetBookingDetailsByIdDAL.cs" />
+    <Compile Include="FeedbackAddDAL.cs" />
+    <Compile Include="CustomerFeedbackDAL.cs" />
+    <Compile Include="FeedBackReportDAL.cs" />
+    <Compile Include="GeneralLedgerReportDAL.cs" />
+    <Compile Include="GetDataForCalDAL.cs" />
+    <Compile Include="HunDaysDAL.cs" />
+    <Compile Include="IssuanceAddDAL.cs" />
+    <Compile Include="IssuanceViewDAL.cs" />
+    <Compile Include="JournalVoucherAddDAL.cs" />
+    <Compile Include="JournalVoucherReportDAL.cs" />
+    <Compile Include="JournalVoucherViewDAL.cs" />
+    <Compile Include="LeadFormDAL.cs" />
+    <Compile Include="LoanAddDAL.cs" />
+    <Compile Include="LoanDeductionDAL.cs" />
+    <Compile Include="LoanDeductViewDAL.cs" />
+    <Compile Include="LoanReportDAL.cs" />
+    <Compile Include="LoanViewDAL.cs" />
+    <Compile Include="LoginDAL.cs" />
+    <Compile Include="MasterPageDAL.cs" />
+    <Compile Include="MedicalDAL.cs" />
+    <Compile Include="MonthlyTargetReportDAL.cs" />
+    <Compile Include="NotificationDAL.cs" />
+    <Compile Include="OpeningViewFormDAL.cs" />
+    <Compile Include="PolicyViewFormDAL.cs" />
+    <Compile Include="ProductAddDAL.cs" />
+    <Compile Include="ProductApprovalDAL.cs" />
+    <Compile Include="ProductCatAddDAL.cs" />
+    <Compile Include="ProductCatDeleteDAL.cs" />
+    <Compile Include="ProductCatViewDAL.cs" />
+    <Compile Include="ProductDeleteDAL.cs" />
+    <Compile Include="ProductExpiryReportDAL.cs" />
+    <Compile Include="ProductSaleAddDAL.cs" />
+    <Compile Include="ProductSaleViewDAL.cs" />
+    <Compile Include="ProductViewDAL.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QueDAL.cs" />
+    <Compile Include="ReceivingViewDAL.cs" />
+    <Compile Include="ReportingDashBoardDAL.cs" />
+    <Compile Include="RoleAddDAL.cs" />
+    <Compile Include="RoleDeleteDAL.cs" />
+    <Compile Include="RoleViewDAL.cs" />
+    <Compile Include="RoleWebFormAddDAL.cs" />
+    <Compile Include="SalaryProcessDAL.cs" />
+    <Compile Include="SalaryProcessReportDAL.cs" />
+    <Compile Include="SalaryProcessViewDAL.cs" />
+    <Compile Include="SalesAfterInvoiceDAL.cs" />
+    <Compile Include="SeatDAL.cs" />
+    <Compile Include="ServiceAddDAL.cs" />
+    <Compile Include="ServiceCatAddDAL.cs" />
+    <Compile Include="ServiceCatDeleteDAL.cs" />
+    <Compile Include="ServiceCatViewDAL.cs" />
+    <Compile Include="ServiceDeleteDAL.cs" />
+    <Compile Include="ServiceDetailAddDAL.cs" />
+    <Compile Include="ServiceDetailDeleteDAL.cs" />
+    <Compile Include="ServiceDetailViewDAL.cs" />
+    <Compile Include="ServiceSaleDAL.cs" />
+    <Compile Include="ServiceViewDAL.cs" />
+    <Compile Include="SetupDAL.cs" />
+    <Compile Include="StockReportDAL.cs" />
+    <Compile Include="SubsidiaryAccountViewDAL.cs" />
+    <Compile Include="SummaryStockReportDAL.cs" />
+    <Compile Include="TowelDAL.cs" />
+    <Compile Include="TowelReportDAL.cs" />
+    <Compile Include="UserAddDAL.cs" />
+    <Compile Include="UserRoleMappingDAL.cs" />
+    <Compile Include="UserViewDAL.cs" />
+    <Compile Include="VendorAddDAL.cs" />
+    <Compile Include="VendorDeleteDAL.cs" />
+    <Compile Include="VendorViewDAL.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AjaxControlToolkit">
+      <Version>20.1.0</Version>
+    </PackageReference>
+    <PackageReference Include="System.Configuration.ConfigurationManager">
+      <Version>10.0.0</Version>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

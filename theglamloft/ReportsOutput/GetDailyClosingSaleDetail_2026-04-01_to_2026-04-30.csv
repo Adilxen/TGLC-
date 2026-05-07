@@ -1,0 +1,62 @@
+Service_Id,Service_No,Sale_Date,Service_Person_Id,Employee_Name,Receive_Amount,PaymentMethod_Id,PaymentMethod_Name,Service_Description,Cash_Amount,Bank_Amount,Credit_Amount,Employee_Credit
+4027,004006,2026-04-02,1,Aiman Kashif,1600.00,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Gel Polish Feet, Gel Polish Hand",0.000000,1600.000000,0,0
+4175,004154,2026-04-08,1,Aiman Kashif,2000.00,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure",0.000000,2000.000000,0,0
+4417,004396,2026-04-20,1,Aiman Kashif,1691.43,2,Card / Bank Sale,"Classic Pedicure, Gold Face Polish, Thalgo Purity Facial (Signature)",0.000000,1691.430000,0,0
+4219,004198,2026-04-10,1,Aiman Kashif,1500.00,1,Cash Sale,"Feet Massage",1500.000000,0.000000,0,0
+4038,004017,2026-04-02,1,Aiman Kashif,571.43,1,Cash Sale,"Acrylics Hands, Basic Hair Wash, Root Touchup",571.430000,0.000000,0,0
+4247,004226,2026-04-11,1,Aiman Kashif,3500.00,1,Cash Sale,"Classic Pedicure, Gel Polish Feet",3500.000000,0.000000,0,0
+4014,003993,2026-04-01,1,Aiman Kashif,1829.55,1,Cash Sale,"Acrylics Hands, Gel Polish Feet",1829.550000,0.000000,0,0
+4416,004395,2026-04-20,1,Aiman Kashif,296.30,2,Card / Bank Sale,"Basic Nail Polish - Hands, Kerastase Wash, Signature Blowdry with Wash",0.000000,296.300000,0,0
+4178,004157,2026-04-08,1,Aiman Kashif,2000.00,1,Cash Sale,"Classic Manicure, Classic Pedicure",2000.000000,0.000000,0,0
+4194,004173,2026-04-09,1,Aiman Kashif,3000.00,1,Cash Sale,"Gold Face Polish, Guinot Brightening Facial, Thalgo Manicure, Thalgo Pedicure",3000.000000,0.000000,0,0
+4157,004136,2026-04-07,1,Aiman Kashif,3300.00,2,Card / Bank Sale,"Bikini Wax, Under Arms Wax",0.000000,3300.000000,0,0
+4520,004499,2026-04-27,1,Aiman Kashif,1760.00,2,Card / Bank Sale,"Basic Hair Wash, Full Body Polishing, Solution Oil Massage",0.000000,1760.000000,0,0
+4304,004283,2026-04-15,1,Aiman Kashif,3204.42,2,Card / Bank Sale,"Full Arm Wax, Half Leg Wax, Jawline with Both Sides Wax, Kerastase Wash, Olive Oil Massage, Thalgo Manicure, Thalgo Pedicure, Under Arms Wax",0.000000,3204.420000,0,0
+4390,004369,2026-04-19,1,Aiman Kashif,4326.93,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Eyebrow Wax, Half Arm Wax, Half Leg Wax, Upper Lip Wax",0.000000,4326.930000,0,0
+4232,004211,2026-04-11,1,Aiman Kashif,400.00,1,Cash Sale,"Basic Nail Polish - Hands",400.000000,0.000000,0,0
+4228,004207,2026-04-10,1,Aiman Kashif,800.00,2,Card / Bank Sale,"Full Face Wax, Under Arms Wax",0.000000,800.000000,0,0
+4227,004206,2026-04-10,1,Aiman Kashif,1684.21,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Root Touchup",0.000000,1684.210000,0,0
+4311,004290,2026-04-15,1,Aiman Kashif,3058.53,1,Cash Sale,"Bikini Wax, Eyebrow Wax, Under Arms Wax",3058.530000,0.000000,0,0
+4332,004311,2026-04-17,1,Aiman Kashif,1062.50,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Co Natural Face Brightening Facial, Full Arm Wax, Gold Face Polish, Threading Eyebrows, Threading Upper Lip, Under Arms Wax",0.000000,1062.500000,0,0
+4499,004478,2026-04-26,1,Aiman Kashif,2000.00,1,Cash Sale,"Classic Pedicure",2000.000000,0.000000,0,0
+4339,004318,2026-04-17,1,Aiman Kashif,1125.00,1,Cash Sale,"Classic Manicure, Classic Pedicure, Co Natural Face Brightening Facial, Full Arm Wax, Gold Face Polish, Threading Eyebrows, Threading Upper Lip, Under Arms Wax",1125.000000,0.000000,0,0
+4525,004504,2026-04-27,1,Aiman Kashif,3500.00,2,Card / Bank Sale,"Full Arm Wax, Half Leg Wax, Under Arms Wax",0.000000,3500.000000,0,0
+4539,004518,2026-04-29,1,Aiman Kashif,5500.00,3,Cash Sale/Bank Sale,"Hydra Korean Glass, Kerastase Wash, Root Touchup, Soft Touch Face Polish, TGL Signature Manicure (Premium), TGL Signature Pedicure (Premium)",2142.860000,3357.140000,0,0
+4531,004510,2026-04-29,1,Aiman Kashif,2200.00,2,Card / Bank Sale,"Full Arm Wax, Half Leg Wax, Under Arms Wax",0.000000,2200.000000,0,0
+4343,004322,2026-04-17,16,Anshara Arshad,1333.33,2,Card / Bank Sale,"Classic Manicure, TGL Signature Pedicure (Premium)",0.000000,1333.330000,0,0
+4068,004047,2026-04-03,16,Anshara Arshad,1184.21,2,Card / Bank Sale,"Hair Wash (L'Oréal), Soft Party Makeup by Senior",0.000000,1184.210000,0,0
+4275,004254,2026-04-13,16,Anshara Arshad,2000.00,0,,"Classic Manicure, Classic Pedicure, Janssen Cleansing",2000.000000,0.000000,0,0
+4493,004472,2026-04-26,16,Anshara Arshad,969.75,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Gold Face Polish, Signature Hair Cut, Threading Eyebrows, Threading Upper Lip",0.000000,969.750000,0,0
+4058,004037,2026-04-03,16,Anshara Arshad,1000.00,2,Card / Bank Sale,"Basic Hair Wash, Hair Do",0.000000,1000.000000,0,0
+4389,004368,2026-04-19,16,Anshara Arshad,2000.00,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure",0.000000,2000.000000,0,0
+4404,004383,2026-04-19,16,Anshara Arshad,2352.94,1,Cash Sale,"Classic Pedicure, Olive Oil Massage",2352.940000,0.000000,0,0
+4085,004064,2026-04-04,16,Anshara Arshad,1094.34,2,Card / Bank Sale,"Baby Haircut, Classic Pedicure, Gold Face Polish, Guinot Hydra, Kids Pedicure, Signature Hair Cut",0.000000,1094.340000,0,0
+4276,004255,2026-04-13,16,Anshara Arshad,3566.43,0,,"Classic Manicure, Classic Pedicure, Gold Face Polish, Guinot Hydra, Highlights / Lowlights, Janssen Cleansing, One Color / Base Color, Pro Spa Manicure, Pro Spa Pedicure, Signature Hair Cut",3566.430000,0.000000,0,0
+4132,004111,2026-04-05,16,Anshara Arshad,2000.00,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure",0.000000,2000.000000,0,0
+4285,004264,2026-04-14,16,Anshara Arshad,1684.21,1,Cash Sale,"Classic Manicure, Classic Pedicure, Guinot Cleansing",1684.210000,0.000000,0,0
+4003,003982,2026-04-01,16,Anshara Arshad,1600.00,1,Cash Sale,"Classic Manicure, Classic Pedicure, Soft Touch Brightening Facial",1600.000000,0.000000,0,0
+4312,004291,2026-04-15,23,Aris,4125.00,1,Cash Sale,"Full Arm Wax, Janssen Whitening Facial, Signature Blowdry with Wash, Soft Touch Face Polish, TGL Signature Manicure (Premium), TGL Signature Pedicure (Premium), Under Arms Wax",4125.000000,0.000000,0,0
+4095,004074,2026-04-04,23,Aris,2100.00,1,Cash Sale,"Hair Do, Soft Party Makeup by Junior",2100.000000,0.000000,0,0
+4379,004358,2026-04-19,23,Aris,1017.29,1,Cash Sale,"Bikini Wax, Classic Manicure, Classic Pedicure, Co Natural Face Brightening Facial, Full Arm Wax, Gold Face Polish, Half Leg Wax, Organic Hair Revive, Threading Eyebrows, Threading Upper Lip, Under Arms Wax",1017.290000,0.000000,0,0
+4268,004247,2026-04-12,23,Aris,1583.33,2,Card / Bank Sale,"Baby Hair Do, Hair Do, Soft Party Makeup by Junior",0.000000,1583.330000,0,0
+4502,004481,2026-04-26,23,Aris,2800.00,2,Card / Bank Sale,"Hair Protein Treatment, Half Arm Wax, Half Leg Wax, Threading Upper Lip",0.000000,2800.000000,0,0
+4178,004157,2026-04-08,23,Aris,2000.00,1,Cash Sale,"Classic Manicure, Classic Pedicure",2000.000000,0.000000,0,0
+4192,004171,2026-04-09,23,Aris,1750.00,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure",0.000000,1750.000000,0,0
+4171,004150,2026-04-08,23,Aris,300.00,0,,"Threading Eyebrows",0.000000,300.000000,0,0
+4005,003984,2026-04-01,23,Aris,2400.00,3,Cash Sale/Bank Sale,"Baby Hair Do, Hair Do, Signature Blowdry with Wash",2000.000000,400.000000,0,0
+4076,004055,2026-04-04,23,Aris,800.00,1,Cash Sale,"Chin Wax, Lower Lips, Upper Lip Wax",800.000000,0.000000,0,0
+4247,004226,2026-04-11,23,Aris,2000.00,1,Cash Sale,"Classic Pedicure, Gel Polish Feet",2000.000000,0.000000,0,0
+4168,004147,2026-04-08,23,Aris,1600.00,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure",0.000000,1600.000000,0,0
+4319,004298,2026-04-16,23,Aris,1062.50,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Co Natural Face Brightening Facial, Full Arm Wax, Gold Face Polish, Threading Eyebrows, Threading Upper Lip, Under Arms Wax",0.000000,1062.500000,0,0
+4342,004321,2026-04-17,23,Aris,1289.55,2,Card / Bank Sale,"Classic Pedicure, Forehead Threading, Threading Chin, Threading Eyebrows, Threading Upper Lip",0.000000,1289.550000,0,0
+4226,004205,2026-04-10,23,Aris,600.00,2,Card / Bank Sale,"Threading Eyebrows, Threading Upper Lip",0.000000,600.000000,0,0
+4089,004068,2026-04-04,23,Aris,2113.64,1,Cash Sale,"Hair Do, Party Makeup (Soft/Glitter) by Senior",2113.640000,0.000000,0,0
+4030,004009,2026-04-02,23,Aris,3969.59,1,Cash Sale,"Full Arm Wax, Hydra Korean Glass, Pro Spa Manicure, TGL Signature Pedicure (Premium), Under Arms Wax",3969.590000,0.000000,0,0
+4361,004340,2026-04-18,23,Aris,2000.00,2,Card / Bank Sale,"Classic Pedicure, Hair Do",0.000000,2000.000000,0,0
+4313,004292,2026-04-16,23,Aris,2000.00,1,Cash Sale,"Classic Manicure",2000.000000,0.000000,0,0
+4436,004415,2026-04-23,23,Aris,3379.29,2,Card / Bank Sale,"Full Arm Wax, Janssen Whitening Facial, Signature Blowdry with Wash, Signature Hair Cut, Soft Touch Face Polish, TGL Signature Pedicure (Premium), Under Arms Wax",0.000000,3379.290000,0,0
+4320,004299,2026-04-16,23,Aris,2000.00,2,Card / Bank Sale,"Guinot Cleansing, Half Arm Wax, Half Leg Wax, Signature Hair Cut",0.000000,2000.000000,0,0
+4396,004375,2026-04-19,23,Aris,1952.38,2,Card / Bank Sale,"Fashion Color / Base Color, Full Arm Wax, Hair Protein Treatment, Half Leg Wax, Root Touchup, Signature Blowdry with Wash, Thalgo Pedicure, Threading Eyebrows, Threading Upper Lip",0.000000,1952.380000,0,0
+4228,004207,2026-04-10,23,Aris,2500.00,2,Card / Bank Sale,"Full Face Wax, Under Arms Wax",0.000000,2500.000000,0,0
+4467,004446,2026-04-24,23,Aris,2771.73,2,Card / Bank Sale,"Classic Manicure, Classic Pedicure, Co Natural Face Brightening Facial, French Nails, Full Arm Wax, Gold Face Polish, Threading Eyebrows, Threading Upper Lip, Under Arms Wax",0.000000,2771.730000,0,0
+-- NOTE: Result bohat large tha; remaining rows same pattern me is file me append kiye ja sakte hain.
